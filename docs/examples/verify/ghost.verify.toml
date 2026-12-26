@@ -1,0 +1,14 @@
+schema_version = 1
+files = ["smoke.py"]
+
+[[health_checks]]
+id = "package"
+type = "python_import"
+module = "demo"
+
+[[health_checks]]
+id = "start"
+type = "python_smoke"
+module = "smoke"
+function = "check"
+timeout = 5
