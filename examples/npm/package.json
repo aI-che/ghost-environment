@@ -1,0 +1,10 @@
+{
+  "name": "sample",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "exit 31"
+  },
+  "dependencies": {
+    "ghostdemo": "file:vendor/ghostdemo-1.0.0.tgz"
+  }
+}
