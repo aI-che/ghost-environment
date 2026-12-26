@@ -25,6 +25,25 @@ Bu örneklerde kod 4 bir eksikliği veya inceleme ihtiyacını belirtir. Hiçbir
 
 [Linux Mint 22.3 ve Ubuntu 24.04.5 x86-64](docs/F23.md) üzerinde Python 3.12.3 ve uv 0.13.7 ile sınandı. Keşif standart kütüphaneyi kullanır. Kurulum ayrıca yerel uv, venv ve doğrulanmış hazır Python paketleri gerektirir. Depo kökünde ./ghost kullanın.
 
+## Terminal örnekleri
+
+Ghost, PostgreSQL gereksiniminin hem Python bağımlılık listesinde hem de Django ayarlarında geçtiğini gösterir. Bu aşamada veritabanı bağlantısını sınamaz.
+
+![Ghost explain çıktısında PostgreSQL gereksiniminin iki kaynağı](docs/screenshots/explain.png)
+
+<details>
+<summary>npm betiklerini ve düzeltme planını göster</summary>
+
+Ghost, uygulama kodunu çalıştırmadan önce incelenmesi gereken betikleri listeler.
+
+![Ghost risk çıktısında npm betikleri ve doğrulama için üç uyarı](docs/screenshots/risk.png)
+
+Karma projede Django sürümü sabitlenmemiş ve npm kilit dosyası eksik. Ghost, projeyi değiştirmeden dokuz adımlık bir plan sunar.
+
+![Ghost fix çıktısında iki kurulum engeli ve dokuz adımlık plan](docs/screenshots/fix.png)
+
+</details>
+
 ## Beta 4 kısa kullanım
 
 | İhtiyaç | Komut |

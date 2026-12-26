@@ -22,6 +22,25 @@ Run these commands from the repository root. Inspection uses the Python standard
 
 An exit code of `4` indicates something needs review. The mixed example intentionally lacks some pinned dependencies. Inspect the report before changing the environment.
 
+## Terminal previews
+
+Ghost traces the PostgreSQL requirement to both the Python dependency list and the Django settings. It leaves the connection status unverified.
+
+![Ghost explain showing the two sources of the PostgreSQL requirement](docs/screenshots/explain.png)
+
+<details>
+<summary>Review npm scripts and preview a repair plan</summary>
+
+The npm example flags scripts for review before any application code runs.
+
+![Ghost risk listing three checks for npm scripts and verification](docs/screenshots/risk.png)
+
+The mixed project lacks a pinned Django dependency and an npm lockfile. The dry run lists nine steps without changing the project.
+
+![Ghost fix showing two blockers and a nine-step plan](docs/screenshots/fix.png)
+
+</details>
+
 ## Plan an offline setup
 
 ```bash
