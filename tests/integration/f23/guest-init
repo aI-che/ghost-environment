@@ -1,0 +1,45 @@
+#!/bin/sh
+# PID 1 in a disposable VM only. Never run as a host setup script.
+[ "$$" = 1 ] && [ -e /ghost-f23-vm ] || exit 1
+export PATH=/usr/local/bin:/usr/bin:/usr/sbin:/bin:/sbin LANG=C.UTF-8 HOME=/home/tester
+finish() {
+    echo "F23_EXIT=$?"
+    sync
+    /busybox poweroff -f
+}
+trap finish EXIT
+set -e
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mkdir -p /dev/pts /mnt/f23 /home/tester
+mount -t devpts devpts /dev/pts
+ln -sf /proc/self/fd /dev/fd
+mount -t tmpfs -o size=128m,mode=0700,uid=1800 ghost-f23 /mnt/f23
+chmod 1777 /tmp
+ip link set lo up
+echo 'tester:x:1800:1800:Guest:/home/tester:/bin/sh' >> /etc/passwd
+echo 'tester:x:1800:' >> /etc/group
+chown 0:0 /usr/local/bin/uv
+chmod 0755 /usr/local/bin/uv
+chown 1800:1800 /home/tester
+cd /opt/ghost
+grep '^PRETTY_NAME=' /etc/os-release
+uname -srmo
+python3 --version
+uv --version
+ip -br link
+setpriv --reuid=1800 --regid=1800 --clear-groups python3 -IBS -u tests/integration/f23/accept.py
+PYTHONPATH=src setpriv --reuid=1800 --regid=1800 --clear-groups python3 -BS -m unittest discover -s tests
+if [ -e /ghost-extended ]; then
+    mkdir -p /dev/shm
+    mount -t tmpfs -o mode=1777,size=256m tmpfs /dev/shm
+    export PATH=/home/tester/.nvm/versions/node/v24.20.0/bin:$PATH
+    chown -R 0:0 /home/tester/.nvm
+    ldconfig
+    node --version
+    setpriv --reuid=1800 --regid=1800 --clear-groups npm --version
+    PYTHONPATH=src:tests setpriv --reuid=1800 --regid=1800 --clear-groups python3 -BS -m unittest discover -s tests/integration/npm
+    setpriv --reuid=1800 --regid=1800 --clear-groups python3 -IBS tests/integration/django_postgres.py --pg-bin /opt/pg/usr/lib/postgresql/16/bin --wheelhouse /opt/wheels --mixed
+    echo F3_PASS
+    setpriv --reuid=1800 --regid=1800 --clear-groups python3 -IBS tests/integration/f23/transfer.py receive /opt/offline
+fi
