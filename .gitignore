@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ghost/
+.env
+.env.*
+!.env.example
+node_modules/
+
+.ghost-npm/
+
+.ghost-test-cache/
+
+/dist/
+/ghost-container/
+/ghost.bundle.zip

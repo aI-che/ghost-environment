@@ -1,0 +1,11 @@
+#!/usr/bin/python3 -IBS
+"""Local Linux launcher. Never search the scanned project for imports."""
+import sys
+from pathlib import Path
+
+if not (sys.flags.isolated and sys.flags.no_site and sys.dont_write_bytecode):
+    sys.exit("Run ./ghost or /usr/bin/python3 -IBS ghost")
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+from ghost_env.cli import main
+
+sys.exit(main())
