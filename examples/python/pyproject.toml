@@ -1,0 +1,5 @@
+[project]
+name = "ghost-example"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["demo-lib>=1.0,<2"]
