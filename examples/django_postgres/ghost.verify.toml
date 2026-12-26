@@ -1,0 +1,20 @@
+schema_version = 1
+files = ["config/__init__.py", "config/settings.py", "config/endpoint.py", "config/urls.py", "config/wsgi.py"]
+
+[[health_checks]]
+id = "driver"
+type = "python_import"
+module = "psycopg"
+
+[[health_checks]]
+id = "django"
+type = "django_check"
+settings = "config.settings"
+
+[[health_checks]]
+id = "database_http"
+type = "wsgi_http"
+module = "config.wsgi"
+path = "/health"
+status = 200
+timeout = 10
