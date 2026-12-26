@@ -1,0 +1,15 @@
+#!/bin/sh
+# Acceptance wrapper for the recorded Linux x86-64 host. No automatic provisioning.
+set -eu
+base=$(dirname "$(realpath "$0")")
+cache=$(realpath "$base/../../../.ghost-test-cache")
+expected=f629fa0edd84647f9efc740d21dbc663481878ff1fe905cd845548a632bf8a60
+test "$(sha256sum "$cache/devbox" | cut -d' ' -f1)" = "$expected"
+test -r /nix/store/pxvqbhk36lgi0mqrnqy3vg7rshs2q5gf-nixpkgs/nixpkgs/flake.nix
+export NIX_PROFILES=/nix/var/nix/profiles/default
+export PATH="$base/bin:$PATH" HOME="$cache/devbox-home" DEVBOX_NO_ANALYTICS=1 DEVBOX_NO_TELEMETRY=1
+export NIX_CONFIG='substituters =
+connect-timeout = 1
+download-attempts = 1'
+export https_proxy=http://127.0.0.1:1 http_proxy=http://127.0.0.1:1
+exec "$cache/devbox" "$@"
