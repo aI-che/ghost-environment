@@ -4,6 +4,12 @@
 
 Ghost is a command-line tool for inspecting unfamiliar Python and Node.js projects before installing dependencies. It reports what the project declares, what the machine provides and which requirements still need attention.
 
+After cloning on Linux, enable the launcher and the two integration test helpers once.
+
+```bash
+chmod +x ghost tests/integration/devbox/bin/nix tests/integration/devbox/offline
+```
+
 ## Try it on the included examples
 
 Run these commands from the repository root. Inspection uses the Python standard library and does not run the example applications.

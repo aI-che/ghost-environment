@@ -1,5 +1,11 @@
 # Ghost Environment · ghost-env 0.5.0-beta.4
 
+Linux üzerinde depoyu klonladıktan sonra başlatıcıya ve iki entegrasyon testi aracına bir kez çalıştırma izni verin.
+
+```bash
+chmod +x ghost tests/integration/devbox/bin/nix tests/integration/devbox/offline
+```
+
 [Karma proje kullanımı](docs/BETA2.md) · [Beta 4 kabulü](docs/BETA4.md)
 
 Tanımadığınız bir projede önce `./ghost explain --project PROJE` ve `./ghost risk --project PROJE` çalıştırın. Hazır bir karma projede `./ghost setup --project PROJE --offline` ile başlayın. Bağımlılık kurulumu ve uygulama doğrulaması ayrı onay ister. İndirme yalnız fetch veya setup --download ile ayrıca onaylanır.
