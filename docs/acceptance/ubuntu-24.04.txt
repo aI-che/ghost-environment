@@ -1,0 +1,20 @@
+SHA256 OK uv 4b5e59bc557ff2cd70934beb59d0eaa92820702853d49f0066b50aa11a8f0c52
+SHA256 OK ubuntu b317dffcf477e61113d24c9f0b3f9fe8aa7e3afb2f299b7807e755f20e6bf58b
+SHA256 OK kernel 7abe2cbea8e7e6db8ced62cfe9917a8f2e781b8aeb83d5d08d0cfc298e4cc014
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+Linux 7.0.0-44-generic x86_64 GNU/Linux
+Python 3.12.3
+uv 0.13.7 (x86_64-unknown-linux-gnu)
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+PASS offline restore + noop
+PASS SIGINT race + previous interpreter + automatic cleanup
+PASS SIGKILL race + previous interpreter + recover
+PASS ENOSPC race + previous interpreter + recover
+PASS upgrade + rollback
+..........................................................................................................................
+----------------------------------------------------------------------
+Ran 122 tests in 19.217s
+
+OK
+F23_EXIT=0
+[   22.493542] reboot: Power down

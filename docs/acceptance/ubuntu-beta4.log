@@ -1,0 +1,75 @@
+SHA256 OK uv 4b5e59bc557ff2cd70934beb59d0eaa92820702853d49f0066b50aa11a8f0c52
+SHA256 OK ubuntu b317dffcf477e61113d24c9f0b3f9fe8aa7e3afb2f299b7807e755f20e6bf58b
+SHA256 OK kernel 7abe2cbea8e7e6db8ced62cfe9917a8f2e781b8aeb83d5d08d0cfc298e4cc014
+SHA256 OK node 89af8424dd53e560b1933f87ba650d8bf57c83ca5a04600eefb31f416aabbae7
+SHA256 OK postgres bf1f4e1f6b755ce4da092cfb0abe4ff997d3e72083f8232b6eaa1e20b1ad792c
+SHA256 OK pq ee4fe30c84db749cf972c086b4b2b5d223a8fedacff8d3340ad943a5ef0f985c
+Source artifact 4e276a7f0c5f4888bd76b19d44efcf0b80f46fe7edb5eff67d9a3799a69321a1
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+Linux 7.0.0-44-generic x86_64 GNU/Linux
+Python 3.12.3
+uv 0.13.7 (x86_64-unknown-linux-gnu)
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+PASS offline restore + noop
+PASS SIGINT race + previous interpreter + automatic cleanup
+PASS SIGKILL race + previous interpreter + recover
+PASS ENOSPC race + previous interpreter + recover
+PASS upgrade + rollback
+.................................................................................................................................................
+----------------------------------------------------------------------
+Ran 145 tests in 26.928s
+
+OK
+v24.20.0
+11.19.0
+........................
+----------------------------------------------------------------------
+Ran 24 tests in 15.467s
+
+OK
+capture 0  []
+doctor 4  []
+explain 0  []
+restore 0 install []
+restore 0 install []
+restore 0 noop []
+restore 0 install []
+restore 0 install []
+restore 0 noop []
+verify 0  []
+verify 0  []
+Mixed check PASS
+Mixed success after 5.58s
+verify 0  []
+verify 4  []
+Mixed check separate Node PostgreSQL blocked db.js
+verify 0  []
+verify 4  []
+Mixed check separate Node PostgreSQL blocked db-client.cjs
+verify 0  []
+verify 4  []
+Mixed check separate Node PostgreSQL blocked db-client.mjs
+verify 0  []
+verify 6  []
+Mixed check wrong_database
+verify 0  []
+verify 6  []
+Mixed check database_access_denied
+verify 0  []
+verify 6  []
+Mixed check socket_missing
+verify 0  []
+verify 0  []
+Mixed check PASS
+rollback 0 switch_back []
+rollback 0 switch_back []
+rollback 0 switch_back []
+rollback 0 switch_back []
+verify 4  []
+PASS: temporary project and cluster removed
+F3_PASS
+Target artifact 4e276a7f0c5f4888bd76b19d44efcf0b80f46fe7edb5eff67d9a3799a69321a1
+MIXED_TRANSFER_PASS
+TRANSFER_PASS
+F23_EXIT=0
+[   70.765376] reboot: Power down

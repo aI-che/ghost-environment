@@ -1,0 +1,79 @@
+SHA256 OK uv 4b5e59bc557ff2cd70934beb59d0eaa92820702853d49f0066b50aa11a8f0c52
+SHA256 OK mint 45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776
+Parallel unsquashfs: Using 4 processors
+484712 inodes (350087 blocks) to write
+
+
+created 322456 files
+created 22897 directories
+created 162235 symlinks
+created 0 devices
+created 0 fifos
+created 0 sockets
+created 21 hardlinks
+SHA256 OK node 89af8424dd53e560b1933f87ba650d8bf57c83ca5a04600eefb31f416aabbae7
+SHA256 OK postgres bf1f4e1f6b755ce4da092cfb0abe4ff997d3e72083f8232b6eaa1e20b1ad792c
+SHA256 OK pq ee4fe30c84db749cf972c086b4b2b5d223a8fedacff8d3340ad943a5ef0f985c
+Source artifact bfdb6201716ac21944a987d3db45c66dbadda4e8728505a756191e6dc9079fa8
+PRETTY_NAME="Linux Mint 22.3"
+Linux 6.14.0-37-generic x86_64 GNU/Linux
+Python 3.12.3
+uv 0.13.7 (x86_64-unknown-linux-gnu)
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+PASS offline restore + noop
+PASS SIGINT race + previous interpreter + automatic cleanup
+PASS SIGKILL race + previous interpreter + recover
+PASS ENOSPC race + previous interpreter + recover
+PASS upgrade + rollback
+..........................................................................................................................................
+----------------------------------------------------------------------
+Ran 138 tests in 55.189s
+
+OK
+v24.20.0
+11.19.0
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 27.200s
+
+OK
+capture 0  []
+doctor 4  []
+explain 0  []
+restore 0 install []
+restore 0 install []
+restore 0 noop []
+restore 0 install []
+restore 0 install []
+restore 0 noop []
+verify 0  []
+verify 0  []
+Mixed check PASS
+Mixed success after 7.88s
+verify 0  []
+verify 4  []
+Mixed check separate Node PostgreSQL blocked
+verify 0  []
+verify 6  []
+Mixed check wrong_database
+verify 0  []
+verify 6  []
+Mixed check database_access_denied
+verify 0  []
+verify 6  []
+Mixed check socket_missing
+verify 0  []
+verify 0  []
+Mixed check PASS
+rollback 0 switch_back []
+rollback 0 switch_back []
+rollback 0 switch_back []
+rollback 0 switch_back []
+verify 4  []
+PASS: temporary project and cluster removed
+F3_PASS
+Target artifact bfdb6201716ac21944a987d3db45c66dbadda4e8728505a756191e6dc9079fa8
+MIXED_TRANSFER_PASS
+TRANSFER_PASS
+F23_EXIT=0
+[  117.943378] reboot: Power down

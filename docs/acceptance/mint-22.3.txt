@@ -1,0 +1,18 @@
+Önceki KVM koşusunun konsol çıktısından aktarılan kabul satırları
+
+SHA256 OK uv 4b5e59bc557ff2cd70934beb59d0eaa92820702853d49f0066b50aa11a8f0c52
+SHA256 OK mint 45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776
+PRETTY_NAME="Linux Mint 22.3"
+Linux 6.14.0-37-generic x86_64 GNU/Linux
+Python 3.12.3
+uv 0.13.7 (x86_64-unknown-linux-gnu)
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP>
+PASS offline restore + noop
+PASS SIGINT race + previous interpreter + automatic cleanup
+PASS SIGKILL race + previous interpreter + recover
+PASS ENOSPC race + previous interpreter + recover
+PASS upgrade + rollback
+Ran 122 tests in 41.115s
+OK
+F23_EXIT=0
+[   48.286207] reboot: Power down

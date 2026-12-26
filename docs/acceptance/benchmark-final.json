@@ -1,0 +1,42 @@
+{
+  "samples": [
+    {
+      "first": 1.367,
+      "repeat": 0.756,
+      "false_ready": 0,
+      "changed": 0
+    },
+    {
+      "first": 1.365,
+      "repeat": 0.795,
+      "false_ready": 0,
+      "changed": 0
+    },
+    {
+      "first": 1.333,
+      "repeat": 0.724,
+      "false_ready": 0,
+      "changed": 0
+    },
+    {
+      "first": 1.212,
+      "repeat": 0.704,
+      "false_ready": 0,
+      "changed": 0
+    },
+    {
+      "first": 1.305,
+      "repeat": 0.726,
+      "false_ready": 0,
+      "changed": 0
+    }
+  ],
+  "automatic_approvals": {
+    "first": 3,
+    "repeat": 1,
+    "negative": 1
+  },
+  "manual_corrections": 0,
+  "first_median": 1.333,
+  "repeat_median": 0.726
+}

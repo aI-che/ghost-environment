@@ -1,0 +1,16 @@
+{
+  "transport": "offline_http_replay",
+  "files": [
+    {
+      "path": "wheelhouse/idna-3.10-py3-none-any.whl",
+      "size": 70442,
+      "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3"
+    },
+    {
+      "path": "vendor/is-sorted-1.0.5.tgz",
+      "size": 2112,
+      "sha256": "44ef76a91b35beddb4550d87fed90ab4140f4577b0a1bc398d0c2f27a7e58753"
+    }
+  ],
+  "repeat_bytes": 0
+}
