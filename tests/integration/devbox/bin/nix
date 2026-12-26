@@ -1,0 +1,5 @@
+#!/bin/sh
+case " $* " in
+*" print-dev-env "*) exec /nix/var/nix/profiles/default/bin/nix "$@" --offline --override-input nixpkgs path:/nix/store/pxvqbhk36lgi0mqrnqy3vg7rshs2q5gf-nixpkgs/nixpkgs ;;
+*) exec /nix/var/nix/profiles/default/bin/nix "$@" ;;
+esac
